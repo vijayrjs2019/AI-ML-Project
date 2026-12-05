@@ -28,7 +28,7 @@ The project uses the NYC Airbnb dataset to analyze property listings, identify p
 The project focuses on using data analysis and Machine Learning techniques to understand patterns in mental well-being and provide a data-driven score prediction.
 
 
-## 3. ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
+## 4. ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
 
 ### 📌 Project Overview
 
