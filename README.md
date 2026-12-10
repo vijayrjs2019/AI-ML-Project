@@ -1,17 +1,27 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
-## 1. 💳 [Credit Risk Assessment – Credit Ledger](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Credit%20Risk%20Assesment%20Using%20SHAP)
+## 1. 😊 [Emotion Detector](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Emotion%20Detector)
 
-📌 Project Overview
+### 📌 Project Overview
 
-Credit Risk Assessment – Credit Ledger is a Machine Learning classification project designed to evaluate loan applicants' creditworthiness and predict the likelihood of credit default based on financial information, personal details, and historical credit behavior.
+**Emotion Detector** is an Artificial Intelligence and Machine Learning project designed to identify and classify human emotions based on input data.
+
+The project uses machine learning and data preprocessing techniques to analyze input features, recognize emotional patterns, and predict different emotion categories.
+
+It demonstrates the practical application of AI/ML for emotion recognition and classification, helping understand how intelligent systems can identify and interpret human emotions.
+
+## 2. 💳 [Credit Risk Assessment – Credit Ledger](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Credit%20Risk%20Assesment%20Using%20SHAP)
+
+### 📌 Project Overview
+
+**Credit Risk Assessment – Credit Ledger** is a Machine Learning classification project designed to evaluate loan applicants' creditworthiness and predict the likelihood of credit default based on financial information, personal details, and historical credit behavior.
 
 The project uses machine learning algorithms, including XGBoost, to analyze applicant data, identify patterns, and classify borrowers according to their credit risk.
 
 The system helps assess potential lending risks by predicting whether an applicant is likely to default on a loan, supporting better and more data-driven credit decisions.
 
-## 2. 🏠 [Room Type Predictor – NYC Airbnb](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Room%20Type%20Predictor%20NYC%20Airbnb)
+## 3. 🏠 [Room Type Predictor – NYC Airbnb](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Room%20Type%20Predictor%20NYC%20Airbnb)
 
 ### 📌 Project Overview
 
@@ -19,7 +29,7 @@ The system helps assess potential lending risks by predicting whether an applica
 
 The project uses the NYC Airbnb dataset to analyze property listings, identify patterns, and build predictive models that classify listings into different room types, such as Entire Home/Apt, Private Room, and Shared Room.
 
-## 3. 🧠 [Mental Health Score (Mansik Santulan Score)](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Mansik%20Santulan%20Score)
+## 4. 🧠 [Mental Health Score (Mansik Santulan Score)](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Mansik%20Santulan%20Score)
 
 ### 📌 Project Overview
 
@@ -28,7 +38,7 @@ The project uses the NYC Airbnb dataset to analyze property listings, identify p
 The project focuses on using data analysis and Machine Learning techniques to understand patterns in mental well-being and provide a data-driven score prediction.
 
 
-## 4. ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
+## 5. ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
 
 ### 📌 Project Overview
 
