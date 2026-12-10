@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emotion Detector</title>
+<style>
+  :root {
+    --bg: #0b0d12; --card: #141821; --border: #232938;
+    --text: #e6e9f0; --muted: #8b93a7; --accent: #7c5cff; --accent2: #22d3ee;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; justify-content: center;
+    padding: 48px 16px; background: radial-gradient(circle at 20% 0%, #1a1440 0%, var(--bg) 45%);
+    color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { width: 100%; max-width: 640px; }
+  h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -.02em; }
+  h1 span { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p.sub { margin: 0 0 24px; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+  textarea {
+    width: 100%; min-height: 130px; resize: vertical; background: #0f121a; color: var(--text);
+    border: 1px solid var(--border); border-radius: 12px; padding: 14px; font: inherit; outline: none;
+  }
+  textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124,92,255,.2); }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 12px; flex-wrap: wrap; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { background: transparent; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+  .chip:hover { color: var(--text); border-color: var(--accent); }
+  button.go {
+    background: linear-gradient(90deg, var(--accent), #5b8cff); color: #fff; border: 0; border-radius: 10px;
+    padding: 11px 22px; font-weight: 600; font-size: 14px; cursor: pointer;
+  }
+  button.go:disabled { opacity: .6; cursor: wait; }
+  #result { margin-top: 20px; display: none; }
+  .top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .emoji { font-size: 44px; }
+  .name { font-size: 22px; font-weight: 700; text-transform: capitalize; }
+  .conf { color: var(--muted); font-size: 14px; }
+  .bar { margin: 10px 0; }
+  .bar .lbl { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; text-transform: capitalize; color: var(--muted); }
+  .bar .track { height: 8px; background: #0f121a; border-radius: 99px; overflow: hidden; }
+  .bar .fill { height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width .6s ease; }
+  .bar.best .lbl { color: var(--text); font-weight: 600; }
+  #error { color: #ff7b8a; margin-top: 14px; font-size: 14px; display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Emotion <span>Detector</span></h1>
+  <p class="sub">Type a sentence and the model will predict the emotion behind it.</p>
+
+  <div class="card">
+    <textarea id="text" placeholder="e.g. i feel so happy and grateful today"></textarea>
+    <div class="row">
+      <div class="chips">
+        <button class="chip" data-t="i feel so happy and grateful today">Joyful</button>
+        <button class="chip" data-t="i am furious that they ignored me again">Angry</button>
+        <button class="chip" data-t="i feel hopeless and alone tonight">Sad</button>
+        <button class="chip" data-t="i am terrified of what might happen tomorrow">Scared</button>
+      </div>
+      <button class="go" id="btn">Analyze</button>
+    </div>
+    <div id="error"></div>
+
+    <div id="result">
+      <div class="top">
+        <div class="emoji" id="emoji"></div>
+        <div>
+          <div class="name" id="name"></div>
+          <div class="conf" id="conf"></div>
+        </div>
+      </div>
+      <div id="bars"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const EMOJI = { joy:"😄", sadness:"😢", anger:"😠", fear:"😨", love:"❤️", surprise:"😲" };
+const $ = id => document.getElementById(id);
+
+document.querySelectorAll(".chip").forEach(c =>
+  c.addEventListener("click", () => { $("text").value = c.dataset.t; analyze(); }));
+$("btn").addEventListener("click", analyze);
+$("text").addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) analyze(); });
+
+async function analyze() {
+  const text = $("text").value.trim();
+  $("error").style.display = "none";
+  if (!text) return showError("Please enter some text.");
+  $("btn").disabled = true; $("btn").textContent = "Analyzing…";
+  try {
+    const res = await fetch("/predict", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text })
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Request failed");
+    render(data);
+  } catch (e) { showError(e.message); }
+  finally { $("btn").disabled = false; $("btn").textContent = "Analyze"; }
+}
+
+function render(d) {
+  $("emoji").textContent = EMOJI[d.emotion] || "🙂";
+  $("name").textContent = d.emotion;
+  $("conf").textContent = (d.confidence * 100).toFixed(1) + "% confidence";
+  const bars = $("bars"); bars.innerHTML = "";
+  Object.entries(d.scores).sort((a, b) => b[1] - a[1]).forEach(([k, v]) => {
+    const el = document.createElement("div");
+    el.className = "bar" + (k === d.emotion ? " best" : "");
+    el.innerHTML = `<div class="lbl"><span>${k}</span><span>${(v*100).toFixed(1)}%</span></div>
+                    <div class="track"><div class="fill"></div></div>`;
+    bars.appendChild(el);
+    requestAnimationFrame(() => el.querySelector(".fill").style.width = (v * 100) + "%");
+  });
+  $("result").style.display = "block";
+}
+
+function showError(m) { $("error").textContent = m; $("error").style.display = "block"; }
+</script>
+</body>
+</html>
