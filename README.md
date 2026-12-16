@@ -5,7 +5,15 @@
 
 ### 📌 Project Overview
 
-**Email/SMS Spam Classifier** is a Machine Learning and NLP project that classifies messages as **Spam** or **Not Spam (Ham)**. It uses **TF-IDF (Term Frequency–Inverse Document Frequency)** for text feature extraction and **Multinomial Naive Bayes (MultinomialNB)** for classification. The project applies text preprocessing techniques such as tokenization, stopword removal, and stemming. An interactive Streamlit application allows users to enter messages and get instant spam detection results.
+**Email/SMS Spam Classifier** is a Machine Learning and Natural Language Processing (NLP) project designed to identify and classify text messages as **Spam** or **Not Spam (Ham)**.
+
+The project uses **TF-IDF (Term Frequency–Inverse Document Frequency)** for text feature extraction and **Multinomial Naive Bayes (MultinomialNB)** for classification to identify spam messages based on their textual patterns.
+
+It implements an NLP-based text classification approach using text preprocessing techniques such as tokenization, stopword removal, stemming, and feature extraction to improve classification performance.
+
+The trained Machine Learning model is integrated with **Streamlit** to provide an interactive web application where users can enter SMS or email messages and receive instant spam detection predictions.
+
+This project demonstrates the practical application of NLP, Machine Learning, text preprocessing, TF-IDF vectorization, classification algorithms, and web application development in building an intelligent spam detection system.
 
 ## 2. 🎬 [Movie Recommender](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Movie%20Recommender)
 
