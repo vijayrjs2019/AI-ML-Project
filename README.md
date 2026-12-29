@@ -1,7 +1,17 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
-## 1. 📧 [Email/SMS Spam Classifier](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Email_SMS%20Spam%20Classifier)
+# 🚗 Car Price Prediction
+
+## 📌 Project Overview
+
+**Car Price Prediction** is a Machine Learning regression project designed to predict the estimated selling price of a used car based on various features such as car brand, model, manufacturing year, kilometers driven, fuel type, transmission, ownership history, and other relevant attributes.
+
+The project uses car sales data to analyze pricing trends, identify important factors affecting vehicle prices, and build predictive models that estimate the market value of used cars.
+
+By applying data preprocessing, Exploratory Data Analysis (EDA), feature engineering, and Machine Learning regression algorithms, the application provides accurate and data-driven car price predictions.
+
+## 📧 [Email/SMS Spam Classifier](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Email_SMS%20Spam%20Classifier)
 
 ### 📌 Project Overview
 
@@ -15,7 +25,7 @@ The trained Machine Learning model is integrated with **Streamlit** to provide a
 
 This project demonstrates the practical application of NLP, Machine Learning, text preprocessing, TF-IDF vectorization, classification algorithms, and web application development in building an intelligent spam detection system.
 
-## 2. 🎬 [Movie Recommender](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Movie%20Recommender)
+## 🎬 [Movie Recommender](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Movie%20Recommender)
 
 ### 📌 Project Overview
 
@@ -30,7 +40,7 @@ The recommendation system is integrated with **FastAPI** to provide movie recomm
 This project demonstrates the practical application of NLP, Machine Learning, text feature extraction, similarity measurement, and API development in building an intelligent movie recommendation system.
 
 
-## 3. 😊 [Emotion Detector](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Emotion%20Detector)
+## 😊 [Emotion Detector](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Emotion%20Detector)
 
 ### 📌 Project Overview
 
@@ -40,7 +50,7 @@ The project uses machine learning and data preprocessing techniques to analyze i
 
 It demonstrates the practical application of AI/ML for emotion recognition and classification, helping understand how intelligent systems can identify and interpret human emotions.
 
-## 4. 💳 [Credit Risk Assessment – Credit Ledger](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Credit%20Risk%20Assesment%20Using%20SHAP)
+## 💳 [Credit Risk Assessment – Credit Ledger](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Credit%20Risk%20Assesment%20Using%20SHAP)
 
 ### 📌 Project Overview
 
@@ -50,7 +60,7 @@ The project uses machine learning algorithms, including XGBoost, to analyze appl
 
 The system helps assess potential lending risks by predicting whether an applicant is likely to default on a loan, supporting better and more data-driven credit decisions.
 
-## 5. 🏠 [Room Type Predictor – NYC Airbnb](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Room%20Type%20Predictor%20NYC%20Airbnb)
+## 🏠 [Room Type Predictor – NYC Airbnb](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Room%20Type%20Predictor%20NYC%20Airbnb)
 
 ### 📌 Project Overview
 
@@ -58,7 +68,7 @@ The system helps assess potential lending risks by predicting whether an applica
 
 The project uses the NYC Airbnb dataset to analyze property listings, identify patterns, and build predictive models that classify listings into different room types, such as Entire Home/Apt, Private Room, and Shared Room.
 
-## 6. 🧠 [Mental Health Score (Mansik Santulan Score)](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Mansik%20Santulan%20Score)
+## 🧠 [Mental Health Score (Mansik Santulan Score)](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Mansik%20Santulan%20Score)
 
 ### 📌 Project Overview
 
@@ -67,7 +77,7 @@ The project uses the NYC Airbnb dataset to analyze property listings, identify p
 The project focuses on using data analysis and Machine Learning techniques to understand patterns in mental well-being and provide a data-driven score prediction.
 
 
-## 7. ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
+## ❤️ [Heart Stroke Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/d0644f61f6077682610271f91df5328121589fc3/Heart%20Stroke%20predication)
 
 ### 📌 Project Overview
 
