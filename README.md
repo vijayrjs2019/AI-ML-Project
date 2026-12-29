@@ -1,9 +1,9 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
-# 🚗 [Car Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Car%20Price%20Prediction)
+## 🚗 [Car Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Car%20Price%20Prediction)
 
-## 📌 Project Overview
+### 📌 Project Overview
 
 **Car Price Prediction** is a Machine Learning regression project designed to predict the estimated selling price of a used car based on various features such as car brand, model, manufacturing year, kilometers driven, fuel type, transmission, ownership history, and other relevant attributes.
 
