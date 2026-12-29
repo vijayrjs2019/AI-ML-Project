@@ -1,7 +1,7 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
-# 🚗 Car Price Prediction
+# 🚗 [Car Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Car%20Price%20Prediction)
 
 ## 📌 Project Overview
 
