@@ -1,6 +1,16 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
+## 🏠 [Bangalore House Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Bangalore%20House%20Price%20Prediction)
+
+### 📌 Project Overview
+
+**Bangalore House Price Prediction** is a Machine Learning regression project designed to predict the estimated price of residential properties in Bangalore based on various features such as location, BHK (bedrooms), total square footage, number of bathrooms, balconies, and other relevant property attributes.
+
+The project uses Bangalore housing market data to analyze real estate pricing trends, identify important factors affecting property prices, and build predictive models that estimate the market value of residential properties.
+
+By applying data preprocessing, Exploratory Data Analysis (EDA), outlier detection, feature engineering, and Machine Learning regression algorithms such as Linear Regression, Lasso Regression, and Ridge Regression, the project aims to provide accurate and data-driven house price predictions.
+
 ## 🚗 [Car Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Car%20Price%20Prediction)
 
 ### 📌 Project Overview
