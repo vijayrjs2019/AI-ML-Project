@@ -1,7 +1,7 @@
 # 🤖 AI & Machine Learning Projects
 
 ---
-## 🏠 [Bangalore House Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Bangalore%20House%20Price%20Prediction)
+## 🏠 [Bangalore House Price Prediction](https://github.com/vijayrjs2019/AI-ML-Project/tree/main/Bangalore%20House%20Prices%20Prediction)
 
 ### 📌 Project Overview
 
